@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Garden Family Restaurant | स्वाद का असली मज़ा</title>
+    <meta name="description" content="Spice Garden Family Restaurant in Ratlam offers delicious Indian, Chinese, and fast food in a hygienic, family-friendly environment.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons (Lucide or similar) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="brand">Spice<span>Garden</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <button id="signin-btn" class="btn btn-outline-sm">Sign In</button>
+                <a href="#reservation" class="btn btn-primary">Book a Table</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-up">Spice Garden Family Restaurant</h1>
+            <p class="tagline fade-up delay-1">स्वाद का असली मज़ा</p>
+            <p class="hero-desc fade-up delay-2">Experience the true taste of India, China, and fast food in a cozy, hygienic, and family-friendly atmosphere.</p>
+            <div class="hero-btns fade-up delay-3">
+                <a href="#menu" class="btn btn-primary btn-lg">Order Now</a>
+                <a href="#reservation" class="btn btn-outline btn-lg">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Bar -->
+    <section class="highlights">
+        <div class="container">
+            <div class="highlight-item">
+                <i data-lucide="truck"></i>
+                <span>Free Home Delivery (3km)</span>
+            </div>
+            <div class="highlight-item">
+                <i data-lucide="users"></i>
+                <span>Family Seating Available</span>
+            </div>
+            <div class="highlight-item">
+                <i data-lucide="party-popper"></i>
+                <span>Birthday Party Bookings</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container grid-2">
+            <div class="about-image reveal-left">
+                <img src="hero-bg.png" alt="Spice Garden Ambience">
+            </div>
+            <div class="about-text reveal-right">
+                <span class="sub-heading">Our Story</span>
+                <h2>A Taste You'll Remember</h2>
+                <p>Spice Garden Family Restaurant is a cozy and welcoming place offering a variety of Indian, Chinese, and fast food dishes. Known for its hygienic environment, affordable pricing, and family-friendly atmosphere, it is a popular spot for locals and visitors alike in Ratlam.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <i data-lucide="check-circle"></i>
+                        <span>Hygienic Environment</span>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="check-circle"></i>
+                        <span>Affordable Pricing</span>
+                    </div>
+                    <div class="feature">
+                        <i data-lucide="check-circle"></i>
+                        <span>Family Friendly</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-heading">Our Menu</span>
+                <h2>Delicious Offerings</h2>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-category="starters">Starters</button>
+                <button class="tab-btn" data-category="main">Main Course</button>
+                <button class="tab-btn" data-category="breads">Breads</button>
+                <button class="tab-btn" data-category="drinks">Beverages</button>
+                <button class="tab-btn" data-category="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Starters -->
+                <div class="menu-item starters">
+                    <div class="item-info">
+                        <h3>Paneer Tikka</h3>
+                        <p>Classic grilled paneer with spices</p>
+                    </div>
+                    <span class="price">₹180</span>
+                </div>
+                <div class="menu-item starters">
+                    <div class="item-info">
+                        <h3>Veg Manchurian</h3>
+                        <p>Crispy veg balls in spicy soy sauce</p>
+                    </div>
+                    <span class="price">₹150</span>
+                </div>
+                <div class="menu-item starters">
+                    <div class="item-info">
+                        <h3>Chicken Lollipop</h3>
+                        <p>Spicy deep-fried chicken appetizers</p>
+                    </div>
+                    <span class="price">₹220</span>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-item main hidden">
+                    <div class="item-info">
+                        <h3>Butter Paneer Masala</h3>
+                        <p>Creamy tomato-based paneer curry</p>
+                    </div>
+                    <span class="price">₹220</span>
+                </div>
+                <div class="menu-item main hidden">
+                    <div class="item-info">
+                        <h3>Dal Tadka</h3>
+                        <p>Yellow lentils tempered with spices</p>
+                    </div>
+                    <span class="price">₹140</span>
+                </div>
+                <div class="menu-item main hidden">
+                    <div class="item-info">
+                        <h3>Chicken Curry</h3>
+                        <p>Home-style aromatic chicken curry</p>
+                    </div>
+                    <span class="price">₹260</span>
+                </div>
+
+                <!-- Breads -->
+                <div class="menu-item breads hidden">
+                    <div class="item-info">
+                        <h3>Butter Naan</h3>
+                        <p>Soft tandoori bread with butter</p>
+                    </div>
+                    <span class="price">₹40</span>
+                </div>
+                <div class="menu-item breads hidden">
+                    <div class="item-info">
+                        <h3>Tandoori Roti</h3>
+                        <p>Traditional whole wheat bread</p>
+                    </div>
+                    <span class="price">₹20</span>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item drinks hidden">
+                    <div class="item-info">
+                        <h3>Cold Coffee</h3>
+                        <p>Refreshing chilled coffee with milk</p>
+                    </div>
+                    <span class="price">₹90</span>
+                </div>
+                <div class="menu-item drinks hidden">
+                    <div class="item-info">
+                        <h3>Fresh Lime Soda</h3>
+                        <p>Sparkling lime refresher</p>
+                    </div>
+                    <span class="price">₹60</span>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item desserts hidden">
+                    <div class="item-info">
+                        <h3>Gulab Jamun</h3>
+                        <p>Warm milk dumplings in syrup</p>
+                    </div>
+                    <span class="price">₹80</span>
+                </div>
+                <div class="menu-item desserts hidden">
+                    <div class="item-info">
+                        <h3>Ice Cream</h3>
+                        <p>Assorted flavors available</p>
+                    </div>
+                    <span class="price">₹70</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <div class="reservation-card">
+                <div class="reservation-content">
+                    <span class="sub-heading">Reservation</span>
+                    <h2>Book a Table</h2>
+                    <p>Planning a family dinner or a birthday celebration? Secure your spot now!</p>
+                    <form id="reservation-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="date" required>
+                            <select required>
+                                <option value="" disabled selected>Select Guests</option>
+                                <option value="2">2 Persons</option>
+                                <option value="4">4 Persons</option>
+                                <option value="6">6+ Persons</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Special Requests (e.g., Birthday Celebration)" rows="4"></textarea>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-heading">Gallery</span>
+                <h2>Our Ambience & Food</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="paneer-tikka.png" alt="Food Item"></div>
+                <div class="gallery-item"><img src="hero-bg.png" alt="Ambience"></div>
+                <div class="gallery-item"><img src="paneer-tikka.png" alt="Food Item"></div>
+                <div class="gallery-item"><img src="hero-bg.png" alt="Ambience"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container grid-2">
+            <div class="contact-info">
+                <span class="sub-heading">Contact Us</span>
+                <h2>Get In Touch</h2>
+                <div class="info-items">
+                    <div class="info-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>45 Main Road, Near Bus Stand, Ratlam, Madhya Pradesh, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="mail"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>spicegardenratlam@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Monday – Sunday: 10:00 AM – 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="map-container">
+                <!-- Placeholder for Google Maps -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117431.14488421334!2d74.960205!3d23.336423!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3963f4581f2183c5%3A0x6b8017f7d983f4f1!2sRatlam%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="brand">Spice<span>Garden</span></span>
+                    <p>स्वाद का असली मज़ा</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Spice Garden Family Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div id="signin-modal" class="modal">
+        <div class="modal-content fade-in">
+            <span class="close-modal">&times;</span>
+            <h2>Welcome Back</h2>
+            <p>Sign in to manage your bookings and orders.</p>
+            <div class="signin-options">
+                <button class="btn-signin google">
+                    <i data-lucide="chrome"></i> Continue with Google
+                </button>
+                <button class="btn-signin facebook">
+                    <i data-lucide="facebook"></i> Continue with Facebook
+                </button>
+                <div class="divider"><span>OR</span></div>
+                <form class="signin-form">
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                </form>
+            </div>
+            <p class="signup-link">Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
